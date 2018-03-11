@@ -10,7 +10,7 @@ Installation
 * Either restart the server or use /bcl reload to reload the config files
 
 Configuration
-* WIP
+* [Configuration](https://github.com/ModdedMinecraft/BetterChunkLoader/wiki/Configuration)
 
 Usage
 * WIP
