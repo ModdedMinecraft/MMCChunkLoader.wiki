@@ -13,7 +13,7 @@ Configuration
 * [Configuration](https://github.com/ModdedMinecraft/BetterChunkLoader/wiki/Configuration)
 
 Usage
-* WIP
+* [Usage](https://github.com/ModdedMinecraft/BetterChunkLoader/wiki/Usage)
 
 Commands & Permissions
 * [Commands](https://github.com/ModdedMinecraft/BetterChunkLoader/blob/master/src/main/java/net/moddedminecraft/betterchunkloader/commands/CommandManager.java)
